@@ -1,6 +1,6 @@
 # samuel cole
 
-i make things from scratch, then scale them. mostly websites.
+i make things from scratch, then scale them.
 
 i really like websites. i'd like to keep them.
 
